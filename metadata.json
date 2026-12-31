@@ -1,0 +1,6 @@
+{
+  "name": "RoomPulse AI",
+  "description": "An AI-powered room rental assistant for students, professionals, and landlords featuring smart room matching, true cost and bill-split analysis, lease red-flag auditing, and tailored inquiry and listing drafts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
